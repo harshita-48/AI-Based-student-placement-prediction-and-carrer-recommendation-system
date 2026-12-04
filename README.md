@@ -148,3 +148,20 @@ curl -X POST http://localhost:8000/predict \
 ## License
 
 MIT
+
+Create a new virtual environment using Python 3.11:
+py -3.11 -m venv .venv
+
+### 1. Activate the Virtual Environment
+.\.venv\Scripts\Activate.ps1
+
+### 2. Install Dependencies
+python -m pip install -r requirements.txt
+
+### 3. Train the Model
+python train_model.py
+
+### 4. Start the FastAPI Server
+uvicorn main:app --reload --host 0.0.0.0 --port 8000
+
+Open the index.html in browser
